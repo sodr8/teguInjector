@@ -1,0 +1,6 @@
+{
+  "name": "teguInjector",
+  "description": "Modular libxposed API 102 Xposed module foundation for Google Pixel 9a (tegu) on Android 17 by Lambda.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
